@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "NightDev Black & Purple Plus",
+  "version": "1.1",
+  "description": "A highly customizable dark Brave theme with purple accents.",
+  "theme": {
+    "colors": {
+      "frame": [10, 10, 10],
+      "toolbar": [20, 20, 30],
+      "tab_text": [255, 255, 255],
+      "tab_background_text": [160, 120, 255],
+      "bookmark_text": [200, 170, 255],
+      "ntp_background": [10, 10, 15],
+      "ntp_text": [255, 255, 255],
+      "button_background": [50, 50, 60],
+
+      "omnibox_background": [25, 25, 35],
+      "omnibox_text": [255, 255, 255],
+      "omnibox_border": [80, 0, 160],
+      "omnibox_selected_text": [255, 255, 255],
+      "omnibox_selection_background": [100, 50, 150]
+    },
+    "properties": {
+      "ntp_background_alignment": "bottom"
+    }
+  }
+}
